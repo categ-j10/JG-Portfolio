@@ -1,0 +1,186 @@
+/* ============================================
+   TYLER RAKE PORTFOLIO
+   DESIGN SYSTEM
+============================================ */
+
+/* Google Fonts */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+:root{
+
+/* ============================================
+   COLORS
+============================================ */
+
+--background:#050816;
+
+--background-secondary:#0b1120;
+
+--card:#101827;
+
+--card-light:#162033;
+
+--glass:rgba(255,255,255,.05);
+
+--glass-border:rgba(255,255,255,.10);
+
+--white:#ffffff;
+
+--text:#dbe4f3;
+
+--text-light:#94a3b8;
+
+--blue:#38bdf8;
+
+--blue-dark:#0ea5e9;
+
+--purple:#8b5cf6;
+
+--pink:#ec4899;
+
+--green:#22c55e;
+
+--orange:#f97316;
+
+/* ============================================
+   GRADIENTS
+============================================ */
+
+--primary-gradient:
+linear-gradient(
+135deg,
+#38bdf8,
+#8b5cf6
+);
+
+--secondary-gradient:
+linear-gradient(
+135deg,
+#0ea5e9,
+#2563eb
+);
+
+--hero-gradient:
+linear-gradient(
+180deg,
+#050816 0%,
+#08111f 40%,
+#111827 100%
+);
+
+--button-gradient:
+linear-gradient(
+90deg,
+#38bdf8,
+#8b5cf6
+);
+
+/* ============================================
+   SHADOWS
+============================================ */
+
+--shadow-small:
+0 10px 25px rgba(0,0,0,.15);
+
+--shadow-medium:
+0 20px 45px rgba(0,0,0,.25);
+
+--shadow-large:
+0 30px 70px rgba(0,0,0,.45);
+
+--glow-blue:
+0 0 40px rgba(56,189,248,.25);
+
+--glow-purple:
+0 0 45px rgba(139,92,246,.25);
+
+/* ============================================
+   FONTS
+============================================ */
+
+--heading-font:'Outfit',sans-serif;
+
+--body-font:'Inter',sans-serif;
+
+/* ============================================
+   FONT SIZES
+============================================ */
+
+--hero-title:clamp(4rem,9vw,7rem);
+
+--section-title:clamp(2.2rem,5vw,4rem);
+
+--subtitle:1.3rem;
+
+--body:1rem;
+
+--small:.9rem;
+
+/* ============================================
+   FONT WEIGHT
+============================================ */
+
+--light:300;
+
+--regular:400;
+
+--medium:500;
+
+--semi:600;
+
+--bold:700;
+
+--extra:800;
+
+/* ============================================
+   BORDER RADIUS
+============================================ */
+
+--radius-small:12px;
+
+--radius-medium:18px;
+
+--radius-large:28px;
+
+--radius-pill:999px;
+
+/* ============================================
+   SPACING
+============================================ */
+
+--space-xs:.5rem;
+
+--space-sm:1rem;
+
+--space-md:2rem;
+
+--space-lg:4rem;
+
+--space-xl:7rem;
+
+--space-xxl:10rem;
+
+/* ============================================
+   TRANSITIONS
+============================================ */
+
+--transition-fast:.25s ease;
+
+--transition:.4s ease;
+
+--transition-slow:.7s ease;
+
+/* ============================================
+   CONTAINER
+============================================ */
+
+--container:1280px;
+
+/* ============================================
+   NAVBAR
+============================================ */
+
+--nav-height:85px;
+
+}
