@@ -1,5 +1,5 @@
 /*=========================================================
-                TYLER RAKE PORTFOLIO
+                JEWEL GEORGE PORTFOLIO
                     SCRIPT.JS
 =========================================================*/
 
@@ -204,11 +204,15 @@ current=section.getAttribute("id");
 
 navItems.forEach(link=>{
 
+if(current){
+
 link.classList.remove("active");
 
 if(link.getAttribute("href").includes(current)){
 
 link.classList.add("active");
+
+}
 
 }
 
@@ -398,7 +402,7 @@ END
 
 console.log(
 
-"%cTyler Rake Portfolio Loaded",
+"%cJewel George Portfolio Loaded",
 
 "color:#38bdf8;font-size:18px;font-weight:bold;"
 
